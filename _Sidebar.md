@@ -23,7 +23,7 @@
 * [Escenarios-v3.42.9](10-Escenarios-ghost-v3.42.9#escenarios)
 ----------
 #### Video VRT
-* [Video Test Regresion Visual](https://youtu.be/j1yUhxBiQXE) 
+* [Video Test Regresion Visual](Video-VRT-(Test-Regresion-Visual)) 
 ----------
 #### 120 escenarios Cypress 
 * [Escenarios](120-Escenarios-de-Cypress)
